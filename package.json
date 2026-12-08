@@ -1,8 +1,8 @@
 {
   "dependencies": {
-    "@cucumber/cucumber": "^9.1.0",
+    "@cucumber/cucumber": "^13.3.0",
     "jsdom": "^21.1.1",
-    "playwright": "^1.37.1"
+    "playwright": "^1.55.1"
   },
   "scripts": {
     "test": "cucumber-js"
