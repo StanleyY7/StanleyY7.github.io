@@ -32,7 +32,7 @@ export class HomePage {
   }
 
   async verifyTitle() {
-    await expect(this.page).toHaveTitle(/Stanley Yu | Software Developer/);
+    await expect(this.page).toHaveTitle(/Stanley Yu | Full Stack Developer/);
   }
 
   async verifySkillsButton() {

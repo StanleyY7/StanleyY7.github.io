@@ -7,6 +7,6 @@ export class App {
   }
 
   async goTo() {
-    await this.page.goto("https://stanleyy7.github.io/");
+    await this.page.goto("/");
   }
 }
